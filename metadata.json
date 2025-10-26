@@ -1,0 +1,5 @@
+{
+  "name": "Student's Medical Reference",
+  "description": "An interactive reference guide for medical college students to look up medical terms and concepts for educational purposes, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
